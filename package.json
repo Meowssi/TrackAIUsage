@@ -1,0 +1,12 @@
+{
+  "name": "trackaiusage",
+  "version": "1.0.0",
+  "description": "Local dashboard for Claude and ChatGPT (Codex) plan limits across multiple accounts.",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "repository": { "type": "git", "url": "git+https://github.com/Meowssi/TrackAIUsage.git" },
+  "keywords": ["claude", "chatgpt", "codex", "usage", "rate-limits", "dashboard"],
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node server.mjs", "demo": "node server.mjs --demo" }
+}
